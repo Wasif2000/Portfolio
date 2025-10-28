@@ -10,8 +10,8 @@ export const siteConfig = {
     github: "https://github.com/wasif2000",
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "I’m Wasif Ali, a passionate Full Stack web developer focused on creating clean, responsive, and user-friendly web experiences. I specialize in React.js and have started expanding my skills in Node.js for full-stack development. I love turning ideas into interactive digital products that not only look great but perform smoothly. With every project, I aim to write efficient code and learn modern technologies to improve my craft. I’m continuously exploring new tools and frameworks to grow as a developer and contribute to meaningful, high-quality web solutions.",
+  skills: ["Javascript", "React","Next.js" ,"Node.js", "Python", "AWS"],
   projects: [
     {
       name: "AI Dev Roundup Newsletter",
